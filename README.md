@@ -1,5 +1,50 @@
-# Vue 3 + Vite
+\# Entre Rostros y Ruido Cultural
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+
+\*\*Práctica 2: Creación de una web de Net Art con Vue 3\*\*
+
+\*Autores: Joaquín Torres y Lionel Collazos\*
+
+
+
+\## Descripción del Proyecto
+
+"Entre Rostros y Ruido Cultural" es una experiencia interactiva de Net Art que explora la identidad cultural fragmentada entre migrantes (Perú) y nativos (España). A través de un collage digital dinámico, personajes en blanco y negro y prendas que brillan con colores neón (estilo chicha), el usuario descubre datos culturales ocultos.
+
+
+
+La obra se transforma con cada visita gracias a la aleatoriedad y, sobre todo, a la \*\*participación comunitaria\*\*: los visitantes dejan sus reflexiones anónimas en un muro de post-its caótico.
+
+
+
+\## Tecnologías Utilizadas
+
+\*   \*\*Vue 3 + Vite\*\*: Framework principal y empaquetador.
+
+\*   \*\*Vue Router\*\*: Para la navegación entre las distintas subpáginas (Rostros, Muro de Voces).
+
+\*   \*\*Pico.css\*\*: Framework CSS para estilos base y accesibilidad.
+
+\*   \*\*Anime.js\*\*: Librería de animación para el movimiento de las prendas.
+
+\*   \*\*Datos\*\*: Uso de archivos JSON locales para la ropa, personajes y comentarios (con mini-API local de Vite).
+
+
+
+\## Cómo ejecutar el proyecto en local
+
+1\. Clona este repositorio.
+
+2\. Instala las dependencias:
+
+&#x20;  ```bash
+
+&#x20;  npm install
+
+3\. Arranca el servidor de desarrollo:
+
+&#x20;  npm run dev
+
+4\. Abre http://localhost:5173 en tu navegador.
+
