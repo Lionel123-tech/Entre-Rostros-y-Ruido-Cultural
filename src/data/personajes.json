@@ -2,7 +2,7 @@
   "peruano": {
     "nombre": "Personaje peruano",
     "base": {
-      "src": "/assets/placeholders/peruano-base.png",
+      "src": "assets/placeholders/peruano-base.png",
       "alt": "Ilustración collage de una persona peruana."
     },
     "zonas": [
@@ -41,7 +41,7 @@
   "espanol": {
     "nombre": "Personaje español",
     "base": {
-      "src": "/assets/placeholders/espanol-base.png",
+      "src": "assets/placeholders/espanol-base.png",
       "alt": "Ilustración collage de una persona española."
     },
     "zonas": [
