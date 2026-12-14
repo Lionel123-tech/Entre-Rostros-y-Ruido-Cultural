@@ -105,23 +105,22 @@ export default {
       }
     },
 
-   capaStyle(capa) {
+    capaStyle(capa) {
       return {
         left: capa.x + '%',
         top: capa.y + '%',
         width: capa.w + '%',
         height: capa.h + '%'
       }
+    },
+
+    resolverSrc(ruta) {
+      if (!ruta) return ''
+      if (ruta.startsWith('http')) return ruta
+      const base = import.meta.env.BASE_URL.endsWith('/')
+        ? import.meta.env.BASE_URL
+        : import.meta.env.BASE_URL + '/'
+      return base + ruta.replace(/^\//, '')
     }
   }
-  
-}
-
-resolverSrc(ruta) {
-  if (!ruta) return ''
-  if (ruta.startsWith('http')) return ruta
-  const base = import.meta.env.BASE_URL.endsWith('/')
-    ? import.meta.env.BASE_URL
-    : import.meta.env.BASE_URL + '/'
-  return base + ruta.replace(/^\//, '')
 }
