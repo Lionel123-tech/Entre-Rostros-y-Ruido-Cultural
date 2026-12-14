@@ -5,7 +5,7 @@
   "peru-cabeza-detalle": {
     "titulo": "Chullo y altiplano",
     "texto": "El chullo no es solo abrigo: sus colores y formas pueden indicar pertenencia, edad o comunidad. Es un objeto visualmente muy potente para el collage.",
-    "imagen": "/assets/placeholders/detalle/detalle-ejemplo.svg",
+    "imagen": "assets/placeholders/detalle/detalle-ejemplo.svg",
     "imagenAlt": "Detalle placeholder de un chullo andino."
   },
   "peru-pecho-breve": {
@@ -14,7 +14,7 @@
   "peru-pecho-detalle": {
     "titulo": "Textiles y capas",
     "texto": "Los tejidos andinos funcionan como capas de memoria. En la obra se representan como capas de collage que se reacomodan.",
-    "imagen": "/assets/placeholders/detalle/detalle-ejemplo.svg",
+    "imagen": "assets/placeholders/detalle/detalle-ejemplo.svg",
     "imagenAlt": "Detalle placeholder de un textil andino."
   },
   "esp-cabeza-breve": {
@@ -23,7 +23,7 @@
   "esp-cabeza-detalle": {
     "titulo": "Boina y símbolo",
     "texto": "La boina aparece en muchas imágenes de lo español, pero su significado cambia según el contexto. La obra lo usa como estereotipo móvil.",
-    "imagen": "/assets/placeholders/detalle/detalle-ejemplo.svg",
+    "imagen": "assets/placeholders/detalle/detalle-ejemplo.svg",
     "imagenAlt": "Detalle placeholder de una boina."
   },
   "esp-pecho-breve": {
@@ -32,7 +32,7 @@
   "esp-pecho-detalle": {
     "titulo": "Tópicos y vida cotidiana",
     "texto": "La cultura española no es un bloque fijo. La obra mezcla objetos cotidianos con estereotipos para que el visitante los cuestione.",
-    "imagen": "/assets/placeholders/detalle/detalle-ejemplo.svg",
+    "imagen": "assets/placeholders/detalle/detalle-ejemplo.svg",
     "imagenAlt": "Detalle placeholder de un abanico."
   }
 }
