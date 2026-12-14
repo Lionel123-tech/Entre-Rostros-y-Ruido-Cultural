@@ -116,3 +116,12 @@ export default {
   }
   
 }
+
+resolverSrc(ruta) {
+  if (!ruta) return ''
+  if (ruta.startsWith('http')) return ruta
+  const base = import.meta.env.BASE_URL.endsWith('/')
+    ? import.meta.env.BASE_URL
+    : import.meta.env.BASE_URL + '/'
+  return base + ruta.replace(/^\//, '')
+}
